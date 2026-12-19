@@ -3121,7 +3121,7 @@
     ],
     "is_live": true,
     "notes": "live at BBC Proms",
-    "reference": "",
+    "reference": "https://www.newspapers.com/image/868445649/?match=4&terms=szeryng%20sargent%20beethoven%20bbc&search-id=c6487d13-3c8e-42ab-9d93-10565e2a3d58&search-rank=26",
     "category_id": 2,
     "sort_key": 61.0
   },
@@ -6647,7 +6647,7 @@
       }
     ],
     "orchestra": "Chicago Symphony Orchestra",
-    "location": "",
+    "location": "Orchestra Hall, Chicago",
     "labels": [
       "unissued"
     ],
@@ -8211,12 +8211,7 @@
     "work": "Sonata for Solo Violin No. 3 in C major, BWV 1005",
     "date_display": "1968/08/13",
     "date_sort": "1968-08-13",
-    "accompanists": [
-      {
-        "name": "Flipse, Marinus",
-        "role": "piano"
-      }
-    ],
+    "accompanists": [],
     "orchestra": "",
     "location": "Grosser Saal des Mozarteums, Salzburg",
     "labels": [
@@ -13300,12 +13295,7 @@
     "work": "Partita for Solo Violin No. 2 in D minor, BWV 1004",
     "date_display": "1974/07/09",
     "date_sort": "1974-07-09",
-    "accompanists": [
-      {
-        "name": "Isador, Michael",
-        "role": "piano"
-      }
-    ],
+    "accompanists": [],
     "orchestra": "",
     "location": "Town Hall, Cheltenham",
     "labels": [
@@ -14695,12 +14685,7 @@
     "work": "Partita for Solo Violin No. 1 in B minor, BWV 1002",
     "date_display": "1976/12/20",
     "date_sort": "1976-12-20",
-    "accompanists": [
-      {
-        "name": "Reiner, Charles",
-        "role": "piano"
-      }
-    ],
+    "accompanists": [],
     "orchestra": "",
     "location": "92nd Street Y, New York",
     "labels": [
@@ -16477,12 +16462,7 @@
     "work": "Partita for Solo Violin No. 2 in D minor, BWV 1004",
     "date_display": "1981/06/25",
     "date_sort": "1981-06-25",
-    "accompanists": [
-      {
-        "name": "Brown, Ian",
-        "role": "piano"
-      }
-    ],
+    "accompanists": [],
     "orchestra": "",
     "location": "Turner Sims\r\nConcert Hall, Southampton",
     "labels": [

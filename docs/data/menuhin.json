@@ -8479,12 +8479,7 @@
     "work": "Partita for Solo Violin No. 3 in E major, BWV 1006",
     "date_display": "1952/08/25",
     "date_sort": "1952-08-25",
-    "accompanists": [
-      {
-        "name": "Gazelle, Marcel",
-        "role": "piano"
-      }
-    ],
+    "accompanists": [],
     "orchestra": "",
     "location": "Ascona",
     "labels": [
@@ -23987,7 +23982,7 @@
     "date_display": "1987/11/13",
     "date_sort": "1987-11-13",
     "accompanists": [],
-    "orchestra": "USSR Ministry of Culture Symphony Orchestra",
+    "orchestra": "",
     "location": "Tchaikosky Concert Hall, Moscow",
     "labels": [
       "EuroArts"
@@ -24006,7 +24001,7 @@
     "date_display": "1987/11/13",
     "date_sort": "1987-11-13",
     "accompanists": [],
-    "orchestra": "USSR Ministry of Culture Symphony Orchestra",
+    "orchestra": "",
     "location": "Tchaikosky Concert Hall, Moscow",
     "labels": [
       "EuroArts"
@@ -24217,12 +24212,7 @@
     "work": "Partita for Solo Violin No. 3 in E major, BWV 1006",
     "date_display": "1988/07/26",
     "date_sort": "1988-07-26",
-    "accompanists": [
-      {
-        "name": "Coker, Paul",
-        "role": "piano"
-      }
-    ],
+    "accompanists": [],
     "orchestra": "",
     "location": "Opera House, Sydney",
     "labels": [

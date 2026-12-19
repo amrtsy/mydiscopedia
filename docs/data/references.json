@@ -156,6 +156,11 @@
         "site_name": "Tokyo Bunka Kaikan",
         "url": "https://i.t-bunka.jp/",
         "description": "Performance database for Tokyo Bunka Kaikan, a major concert hall in Tokyo."
+      },
+      {
+        "site_name": "Konserthuset Stockholm",
+        "url": "https://www.konserthuset.se/en/about-us/historic-archive/",
+        "description": null
       }
     ]
   },

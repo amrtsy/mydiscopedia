@@ -7346,8 +7346,8 @@
         "role": "conductor"
       }
     ],
-    "orchestra": "Stockholm Festival Orchestra",
-    "location": "Stockholm",
+    "orchestra": "Stockholm Philharmonic Orchestra",
+    "location": "Konserthuset, Stockholm",
     "labels": [
       "medici arts"
     ],
@@ -10705,7 +10705,7 @@
     "orchestra": "Orchestre national de la RTF(1949-1964)",
     "location": "Strasbourg",
     "labels": [
-      "INA",
+      "INA(download)",
       "Spectrum Sound"
     ],
     "is_live": true,
@@ -10730,7 +10730,7 @@
     "orchestra": "Orchestre national de la RTF(1949-1964)",
     "location": "Strasbourg",
     "labels": [
-      "INA",
+      "INA(download)",
       "Spectrum Sound"
     ],
     "is_live": true,
@@ -10755,7 +10755,7 @@
     "orchestra": "Orchestre national de la RTF(1949-1964)",
     "location": "Strasbourg",
     "labels": [
-      "INA",
+      "INA(download)",
       "Spectrum Sound"
     ],
     "is_live": true,
@@ -10780,7 +10780,7 @@
     "orchestra": "Orchestre national de la RTF(1949-1964)",
     "location": "Strasbourg",
     "labels": [
-      "INA",
+      "INA(download)",
       "Spectrum Sound"
     ],
     "is_live": true,
@@ -10805,7 +10805,7 @@
     "orchestra": "Orchestre national de la RTF(1949-1964)",
     "location": "Strasbourg",
     "labels": [
-      "INA",
+      "INA(download)",
       "Spectrum Sound"
     ],
     "is_live": true,
@@ -10898,6 +10898,10 @@
       {
         "name": "Ormandy, Eugene",
         "role": "conductor"
+      },
+      {
+        "name": "Stern, Isaac",
+        "role": "violin"
       }
     ],
     "orchestra": "Philadelphia Orchestra",
@@ -10922,6 +10926,10 @@
       {
         "name": "Ormandy, Eugene",
         "role": "conductor"
+      },
+      {
+        "name": "Stern, Isaac",
+        "role": "violin"
       }
     ],
     "orchestra": "Philadelphia Orchestra",
@@ -10946,6 +10954,10 @@
       {
         "name": "Ormandy, Eugene",
         "role": "conductor"
+      },
+      {
+        "name": "Stern, Isaac",
+        "role": "violin"
       }
     ],
     "orchestra": "Philadelphia Orchestra",
@@ -10970,6 +10982,10 @@
       {
         "name": "Ormandy, Eugene",
         "role": "conductor"
+      },
+      {
+        "name": "Stern, Isaac",
+        "role": "violin"
       }
     ],
     "orchestra": "Philadelphia Orchestra",
@@ -17975,6 +17991,30 @@
   },
   {
     "id": 721,
+    "composer": "Bach, Johann Sebastian",
+    "composer_id": "10",
+    "work": "Brandenburg Concerto No. 4 in G major, BWV 1049",
+    "date_display": "1968/12/08",
+    "date_sort": "1968-12-08",
+    "accompanists": [
+      {
+        "name": "Oistrakh, David",
+        "role": "conductor"
+      }
+    ],
+    "orchestra": "Swedish Radio Symphony Orchestra",
+    "location": "Konserthuset, Stockholm",
+    "labels": [
+      "unissued"
+    ],
+    "is_live": true,
+    "notes": "live",
+    "reference": "",
+    "category_id": 2,
+    "sort_key": 1049.0
+  },
+  {
+    "id": 722,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 3 in G major, K. 216",
@@ -17998,7 +18038,7 @@
     "sort_key": 216.0
   },
   {
-    "id": 722,
+    "id": 723,
     "composer": "Schubert, Franz",
     "composer_id": "210",
     "work": "Violin Sonata in A major 'Duo', D. 574",
@@ -18022,7 +18062,7 @@
     "sort_key": 574.0
   },
   {
-    "id": 723,
+    "id": 724,
     "composer": "Franck, César",
     "composer_id": "84",
     "work": "Violin Sonata in A major",
@@ -18046,7 +18086,7 @@
     "sort_key": 8.0
   },
   {
-    "id": 724,
+    "id": 725,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Sonata No. 3 in D minor, Op. 108",
@@ -18070,7 +18110,7 @@
     "sort_key": 108.0
   },
   {
-    "id": 725,
+    "id": 726,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Adagio cantabile from Violin Sonata No. 6 in A major, Op. 30 No. 1",
@@ -18094,7 +18134,7 @@
     "sort_key": 30.12
   },
   {
-    "id": 726,
+    "id": 727,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Scherzo from Violin Sonata No. 5 in F major 'Spring', Op. 24",
@@ -18118,7 +18158,7 @@
     "sort_key": 24.3
   },
   {
-    "id": 727,
+    "id": 728,
     "composer": "Franck, César",
     "composer_id": "84",
     "work": "Piano Quintet in F minor",
@@ -18146,7 +18186,7 @@
     "sort_key": null
   },
   {
-    "id": 728,
+    "id": 729,
     "composer": "Prokofiev, Sergei",
     "composer_id": "179",
     "work": "Violin Sonata No. 1 in F minor, Op. 80",
@@ -18170,7 +18210,7 @@
     "sort_key": 80.0
   },
   {
-    "id": 729,
+    "id": 730,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 4 in D major, K. 218",
@@ -18194,7 +18234,7 @@
     "sort_key": 218.0
   },
   {
-    "id": 730,
+    "id": 731,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Concerto for Two Violins in D minor, BWV 1043",
@@ -18222,7 +18262,7 @@
     "sort_key": 1043.0
   },
   {
-    "id": 731,
+    "id": 732,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Sonata No. 6 in A major, Op. 30 No. 1",
@@ -18246,7 +18286,7 @@
     "sort_key": 30.1
   },
   {
-    "id": 732,
+    "id": 733,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Sonata No. 3 in D minor, Op. 108",
@@ -18270,7 +18310,7 @@
     "sort_key": 108.0
   },
   {
-    "id": 733,
+    "id": 734,
     "composer": "Shostakovich, Dmitri",
     "composer_id": "219",
     "work": "Violin Sonata, Op. 134",
@@ -18294,7 +18334,7 @@
     "sort_key": 134.0
   },
   {
-    "id": 734,
+    "id": 735,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Double Concerto in A minor, Op. 102",
@@ -18323,7 +18363,7 @@
     "sort_key": 102.0
   },
   {
-    "id": 735,
+    "id": 736,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Concerto in D major, Op. 77",
@@ -18348,7 +18388,7 @@
     "sort_key": 77.0
   },
   {
-    "id": 736,
+    "id": 737,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Sonata No. 5 in F major 'Spring', Op. 24",
@@ -18372,7 +18412,7 @@
     "sort_key": 24.0
   },
   {
-    "id": 737,
+    "id": 738,
     "composer": "Prokofiev, Sergei",
     "composer_id": "179",
     "work": "Violin Sonata No. 1 in F minor, Op. 80",
@@ -18396,7 +18436,7 @@
     "sort_key": 80.0
   },
   {
-    "id": 738,
+    "id": 739,
     "composer": "Bartók, Béla",
     "composer_id": "14",
     "work": "Hungarian Folksongs, Sz. 42",
@@ -18420,7 +18460,7 @@
     "sort_key": 42.0
   },
   {
-    "id": 739,
+    "id": 740,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Concerto in D major, Op. 77",
@@ -18444,7 +18484,7 @@
     "sort_key": 77.0
   },
   {
-    "id": 740,
+    "id": 741,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Triple Concerto in C major, Op. 56",
@@ -18477,7 +18517,7 @@
     "sort_key": 56.0
   },
   {
-    "id": 741,
+    "id": 742,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Violin Concerto No. 1 in A minor, BWV 1041",
@@ -18501,7 +18541,7 @@
     "sort_key": 1041.0
   },
   {
-    "id": 742,
+    "id": 743,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Concerto in D major, Op. 77",
@@ -18525,7 +18565,7 @@
     "sort_key": 77.0
   },
   {
-    "id": 743,
+    "id": 744,
     "composer": "Shostakovich, Dmitri",
     "composer_id": "219",
     "work": "Violin Concerto No. 2 in C-sharp minor, Op. 129",
@@ -18549,7 +18589,7 @@
     "sort_key": 129.0
   },
   {
-    "id": 744,
+    "id": 745,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 5 in A major 'Turkish', K. 219",
@@ -18573,7 +18613,7 @@
     "sort_key": 219.0
   },
   {
-    "id": 745,
+    "id": 746,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Concerto in D major, Op. 61",
@@ -18597,7 +18637,7 @@
     "sort_key": 61.0
   },
   {
-    "id": 746,
+    "id": 747,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Triple Concerto in C major, Op. 56",
@@ -18629,7 +18669,7 @@
     "sort_key": 56.0
   },
   {
-    "id": 747,
+    "id": 748,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Concerto in D major, Op. 77",
@@ -18654,7 +18694,7 @@
     "sort_key": 77.0
   },
   {
-    "id": 748,
+    "id": 749,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 5 in A major 'Turkish', K. 219",
@@ -18680,7 +18720,7 @@
     "sort_key": 219.0
   },
   {
-    "id": 749,
+    "id": 750,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Concerto in D major, Op. 77",
@@ -18705,7 +18745,7 @@
     "sort_key": 77.0
   },
   {
-    "id": 750,
+    "id": 751,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 5 in A major 'Turkish', K. 219",
@@ -18730,7 +18770,7 @@
     "sort_key": 219.0
   },
   {
-    "id": 751,
+    "id": 752,
     "composer": "Prokofiev, Sergei",
     "composer_id": "179",
     "work": "Violin Concerto No. 1 in D minor, Op. 19",
@@ -18755,7 +18795,7 @@
     "sort_key": 19.0
   },
   {
-    "id": 752,
+    "id": 753,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Concerto in D major, Op. 77",
@@ -18779,7 +18819,7 @@
     "sort_key": 77.0
   },
   {
-    "id": 753,
+    "id": 754,
     "composer": "Prokofiev, Sergei",
     "composer_id": "179",
     "work": "Violin Concerto No. 1 in D minor, Op. 19",
@@ -18803,7 +18843,7 @@
     "sort_key": 19.0
   },
   {
-    "id": 754,
+    "id": 755,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Sonata No. 1 in G major, Op. 78",
@@ -18827,7 +18867,7 @@
     "sort_key": 78.0
   },
   {
-    "id": 755,
+    "id": 756,
     "composer": "Tartini, Giuseppe",
     "composer_id": "237",
     "work": "Violin Sonata in G minor 'Didone abbandonata', Op. 1 No. 10",
@@ -18851,7 +18891,7 @@
     "sort_key": 1.1
   },
   {
-    "id": 756,
+    "id": 757,
     "composer": "Tartini, Giuseppe",
     "composer_id": "237",
     "work": "Violin Sonata in G minor 'Devil's Trill'",
@@ -18875,7 +18915,7 @@
     "sort_key": null
   },
   {
-    "id": 757,
+    "id": 758,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Sonata No. 1 in D major, Op. 12 No. 1",
@@ -18900,7 +18940,7 @@
     "sort_key": 12.1
   },
   {
-    "id": 758,
+    "id": 759,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Sonata No. 3 in E-flat major, Op. 12 No. 3",
@@ -18925,7 +18965,7 @@
     "sort_key": 12.3
   },
   {
-    "id": 759,
+    "id": 760,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Sonata No. 10 in G major, Op. 96",
@@ -18950,7 +18990,7 @@
     "sort_key": 96.0
   },
   {
-    "id": 760,
+    "id": 761,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Scherzo from Violin Sonata No. 5 in F major 'Spring', Op. 24",
@@ -18974,7 +19014,7 @@
     "sort_key": 24.3
   },
   {
-    "id": 761,
+    "id": 762,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Adagio cantabile from Violin Sonata No. 6 in A major, Op. 30 No. 1",
@@ -18998,7 +19038,7 @@
     "sort_key": 30.12
   },
   {
-    "id": 762,
+    "id": 763,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Brandenburg Concerto No. 4 in G major, BWV 1049",
@@ -19022,7 +19062,7 @@
     "sort_key": 1049.0
   },
   {
-    "id": 763,
+    "id": 764,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 4 in D major, K. 218",
@@ -19046,7 +19086,7 @@
     "sort_key": 218.0
   },
   {
-    "id": 764,
+    "id": 765,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Violin Sonata No. 2 in A major, BWV 1015",
@@ -19070,7 +19110,7 @@
     "sort_key": 1015.0
   },
   {
-    "id": 765,
+    "id": 766,
     "composer": "Shostakovich, Dmitri",
     "composer_id": "219",
     "work": "Violin Sonata, Op. 134",
@@ -19094,7 +19134,7 @@
     "sort_key": 134.0
   },
   {
-    "id": 766,
+    "id": 767,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Sonata No. 9 in A major 'Kreutzer', Op. 47",
@@ -19118,7 +19158,7 @@
     "sort_key": 47.0
   },
   {
-    "id": 767,
+    "id": 768,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Concerto for Violin and Oboe in C minor, BWV 1060",
@@ -19135,7 +19175,7 @@
       }
     ],
     "orchestra": "Swedish Radio Symphony Orchestra",
-    "location": "Stockholm",
+    "location": "Konserthuset, Stockholm",
     "labels": [
       "Doremi"
     ],
@@ -19146,7 +19186,7 @@
     "sort_key": 1060.0
   },
   {
-    "id": 768,
+    "id": 769,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Concerto in D major, Op. 61",
@@ -19170,7 +19210,7 @@
     "sort_key": 61.0
   },
   {
-    "id": 769,
+    "id": 770,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 4 in D major, K. 218",
@@ -19195,7 +19235,7 @@
     "sort_key": 218.0
   },
   {
-    "id": 770,
+    "id": 771,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 5 in A major 'Turkish', K. 219",
@@ -19220,7 +19260,7 @@
     "sort_key": 219.0
   },
   {
-    "id": 771,
+    "id": 772,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 5 in A major 'Turkish', K. 219",
@@ -19244,7 +19284,7 @@
     "sort_key": 219.0
   },
   {
-    "id": 772,
+    "id": 773,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 1 in B-flat major, K. 207",
@@ -19269,7 +19309,7 @@
     "sort_key": 207.0
   },
   {
-    "id": 773,
+    "id": 774,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 3 in G major, K. 216",
@@ -19294,7 +19334,7 @@
     "sort_key": 216.0
   },
   {
-    "id": 774,
+    "id": 775,
     "composer": "Bartók, Béla",
     "composer_id": "14",
     "work": "Violin Sonata No. 1, Sz. 75",
@@ -19318,7 +19358,7 @@
     "sort_key": 75.0
   },
   {
-    "id": 775,
+    "id": 776,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "12 Variations on 'La bergère Célimène', K. 359/374a",
@@ -19342,7 +19382,7 @@
     "sort_key": 359.0
   },
   {
-    "id": 776,
+    "id": 777,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Brandenburg Concerto No. 4 in G major, BWV 1049",
@@ -19366,7 +19406,7 @@
     "sort_key": 1049.0
   },
   {
-    "id": 777,
+    "id": 778,
     "composer": "Prokofiev, Sergei",
     "composer_id": "179",
     "work": "Violin Concerto No. 1 in D minor, Op. 19",
@@ -19393,7 +19433,7 @@
     "sort_key": 19.0
   },
   {
-    "id": 778,
+    "id": 779,
     "composer": "Reger, Max",
     "composer_id": "189",
     "work": "Prelude for solo violin in G minor, Op. 117 No. 2",
@@ -19412,7 +19452,7 @@
     "sort_key": 117.22
   },
   {
-    "id": 779,
+    "id": 780,
     "composer": "Stenhammar, Wilhelm",
     "composer_id": "226",
     "work": "Violin Sonata in A minor, Op. 19",
@@ -19437,7 +19477,32 @@
     "sort_key": 19.0
   },
   {
-    "id": 780,
+    "id": 781,
+    "composer": "Aulin, Tor",
+    "composer_id": "5",
+    "work": "Berceuse - No.3 from Four Aqvareller",
+    "date_display": "1971/09/08",
+    "date_sort": "1971-09-08",
+    "accompanists": [
+      {
+        "name": "Erikson, Greta",
+        "role": "piano"
+      }
+    ],
+    "orchestra": "",
+    "location": "Stockholm",
+    "labels": [
+      "Doremi",
+      "Warner"
+    ],
+    "is_live": true,
+    "notes": "live",
+    "reference": "",
+    "category_id": 1,
+    "sort_key": null
+  },
+  {
+    "id": 782,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Double Concerto in A minor, Op. 102",
@@ -19465,7 +19530,7 @@
     "sort_key": 102.0
   },
   {
-    "id": 781,
+    "id": 783,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Adagio in E major, K. 261",
@@ -19490,7 +19555,7 @@
     "sort_key": 261.0
   },
   {
-    "id": 782,
+    "id": 784,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Rondo in B-flat major, K. 269",
@@ -19515,7 +19580,7 @@
     "sort_key": 269.0
   },
   {
-    "id": 783,
+    "id": 785,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Rondo in C major, K. 373",
@@ -19540,7 +19605,7 @@
     "sort_key": 373.0
   },
   {
-    "id": 784,
+    "id": 786,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 2 in D major, K. 211",
@@ -19565,7 +19630,7 @@
     "sort_key": 211.0
   },
   {
-    "id": 785,
+    "id": 787,
     "composer": "Tchaikovsky, Pyotr Ilyich",
     "composer_id": "238",
     "work": "Violin Concerto in D major, Op. 35",
@@ -19589,7 +19654,7 @@
     "sort_key": 35.0
   },
   {
-    "id": 786,
+    "id": 788,
     "composer": "Shostakovich, Dmitri",
     "composer_id": "219",
     "work": "Violin Concerto No. 2 in C-sharp minor, Op. 129",
@@ -19614,7 +19679,7 @@
     "sort_key": 129.0
   },
   {
-    "id": 787,
+    "id": 789,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 3 in G major, K. 216",
@@ -19638,7 +19703,7 @@
     "sort_key": 216.0
   },
   {
-    "id": 788,
+    "id": 790,
     "composer": "Locatelli, Pietro Antonio",
     "composer_id": "137",
     "work": "Caprice 'Harmonious Labyrinth'",
@@ -19657,7 +19722,7 @@
     "sort_key": null
   },
   {
-    "id": 789,
+    "id": 791,
     "composer": "Locatelli, Pietro Antonio",
     "composer_id": "137",
     "work": "Caprice 'Harmonious Labyrinth'",
@@ -19676,7 +19741,7 @@
     "sort_key": null
   },
   {
-    "id": 790,
+    "id": 792,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Sinfonia Concertante in E-flat major, K. 364",
@@ -19705,7 +19770,7 @@
     "sort_key": 364.0
   },
   {
-    "id": 791,
+    "id": 793,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Concertone in C major, K. 190",
@@ -19734,7 +19799,7 @@
     "sort_key": 190.0
   },
   {
-    "id": 792,
+    "id": 794,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Brandenburg Concerto No. 4 in G major, BWV 1049",
@@ -19758,7 +19823,7 @@
     "sort_key": 1049.0
   },
   {
-    "id": 793,
+    "id": 795,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Concerto for Two Violins in D minor, BWV 1043",
@@ -19786,7 +19851,7 @@
     "sort_key": 1043.0
   },
   {
-    "id": 794,
+    "id": 796,
     "composer": "Bartók, Béla",
     "composer_id": "14",
     "work": "Violin Sonata No. 1, Sz. 75",
@@ -19810,7 +19875,7 @@
     "sort_key": 75.0
   },
   {
-    "id": 795,
+    "id": 797,
     "composer": "Prokofiev, Sergei",
     "composer_id": "179",
     "work": "Violin Sonata No. 1 in F minor, Op. 80",
@@ -19834,7 +19899,7 @@
     "sort_key": 80.0
   },
   {
-    "id": 796,
+    "id": 798,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Sonata No. 2 in A major, Op. 100",
@@ -19858,7 +19923,7 @@
     "sort_key": 100.0
   },
   {
-    "id": 797,
+    "id": 799,
     "composer": "Schubert, Franz",
     "composer_id": "210",
     "work": "Andantino from Violin Sonata in A major 'Duo', D. 574",
@@ -19882,7 +19947,7 @@
     "sort_key": 574.0
   },
   {
-    "id": 798,
+    "id": 800,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Rondo from Violin Sonata No. 1 in D major, Op. 12 No. 1",
@@ -19906,7 +19971,7 @@
     "sort_key": 12.13
   },
   {
-    "id": 799,
+    "id": 801,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Triple Concerto in C major, Op. 56",
@@ -19938,7 +20003,7 @@
     "sort_key": 56.0
   },
   {
-    "id": 800,
+    "id": 802,
     "composer": "Grieg, Edvard Hagerup",
     "composer_id": "102",
     "work": "Violin Sonata No. 2 in G major, Op. 13",
@@ -19962,7 +20027,7 @@
     "sort_key": 13.0
   },
   {
-    "id": 801,
+    "id": 803,
     "composer": "Bartók, Béla",
     "composer_id": "14",
     "work": "Violin Sonata No. 1, Sz. 75",
@@ -19986,7 +20051,7 @@
     "sort_key": 75.0
   },
   {
-    "id": 802,
+    "id": 804,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Sonata No. 1 in G major, Op. 78",
@@ -20010,7 +20075,7 @@
     "sort_key": 78.0
   },
   {
-    "id": 803,
+    "id": 805,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "12 Variations on 'La bergère Célimène', K. 359/374a",
@@ -20034,7 +20099,7 @@
     "sort_key": 359.0
   },
   {
-    "id": 804,
+    "id": 806,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Scherzo from F.A.E. Sonata",
@@ -20058,7 +20123,7 @@
     "sort_key": null
   },
   {
-    "id": 805,
+    "id": 807,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Sinfonia Concertante in E-flat major, K. 364",
@@ -20086,7 +20151,7 @@
     "sort_key": 364.0
   },
   {
-    "id": 806,
+    "id": 808,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Sonata in D major, K. 306 (300i)",
@@ -20110,7 +20175,7 @@
     "sort_key": 306.0
   },
   {
-    "id": 807,
+    "id": 809,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Sonata in B-flat major, K. 454",
@@ -20134,7 +20199,7 @@
     "sort_key": 454.0
   },
   {
-    "id": 808,
+    "id": 810,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Sonata in E-flat major, K. 481",
@@ -20158,7 +20223,7 @@
     "sort_key": 481.0
   },
   {
-    "id": 809,
+    "id": 811,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Concerto in D major, Op. 77",
@@ -20182,7 +20247,7 @@
     "sort_key": 77.0
   },
   {
-    "id": 810,
+    "id": 812,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Sonata No. 2 in A major, Op. 100",
@@ -20206,7 +20271,7 @@
     "sort_key": 100.0
   },
   {
-    "id": 811,
+    "id": 813,
     "composer": "Bartók, Béla",
     "composer_id": "14",
     "work": "Violin Sonata No. 1, Sz. 75",
@@ -20230,7 +20295,7 @@
     "sort_key": 75.0
   },
   {
-    "id": 812,
+    "id": 814,
     "composer": "Prokofiev, Sergei",
     "composer_id": "179",
     "work": "Violin Sonata No. 1 in F minor, Op. 80",
@@ -20254,7 +20319,7 @@
     "sort_key": 80.0
   },
   {
-    "id": 813,
+    "id": 815,
     "composer": "Schubert, Franz",
     "composer_id": "210",
     "work": "Andantino from Violin Sonata in A major 'Duo', D. 574",
@@ -20278,7 +20343,7 @@
     "sort_key": 574.0
   },
   {
-    "id": 814,
+    "id": 816,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Rondo from Violin Sonata No. 1 in D major, Op. 12 No. 1",
@@ -20302,7 +20367,7 @@
     "sort_key": 12.13
   },
   {
-    "id": 815,
+    "id": 817,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 3 in G major, K. 216",
@@ -20327,7 +20392,7 @@
     "sort_key": 216.0
   },
   {
-    "id": 816,
+    "id": 818,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 5 in A major 'Turkish', K. 219",
@@ -20351,7 +20416,7 @@
     "sort_key": 219.0
   },
   {
-    "id": 817,
+    "id": 819,
     "composer": "Prokofiev, Sergei",
     "composer_id": "179",
     "work": "Violin Concerto No. 1 in D minor, Op. 19",
@@ -20375,7 +20440,7 @@
     "sort_key": 19.0
   },
   {
-    "id": 818,
+    "id": 820,
     "composer": "Shostakovich, Dmitri",
     "composer_id": "219",
     "work": "Violin Concerto No. 1 in A minor, Op. 99",
@@ -20399,7 +20464,7 @@
     "sort_key": 99.0
   },
   {
-    "id": 819,
+    "id": 821,
     "composer": "Shostakovich, Dmitri",
     "composer_id": "219",
     "work": "Violin Concerto No. 1 in A minor, Op. 99",
@@ -20424,7 +20489,7 @@
     "sort_key": 99.0
   },
   {
-    "id": 820,
+    "id": 822,
     "composer": "Tchaikovsky, Pyotr Ilyich",
     "composer_id": "238",
     "work": "Violin Concerto in D major, Op. 35",
@@ -20448,7 +20513,7 @@
     "sort_key": 35.0
   },
   {
-    "id": 821,
+    "id": 823,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Sonata in B-flat major, K. 454",
@@ -20472,7 +20537,7 @@
     "sort_key": 454.0
   },
   {
-    "id": 822,
+    "id": 824,
     "composer": "Prokofiev, Sergei",
     "composer_id": "179",
     "work": "Violin Sonata No. 2 in D major, Op. 94bis",
@@ -20497,7 +20562,7 @@
     "sort_key": 94.0
   },
   {
-    "id": 823,
+    "id": 825,
     "composer": "Debussy, Claude",
     "composer_id": "58",
     "work": "Violin Sonata in G minor",
@@ -20523,7 +20588,7 @@
     "sort_key": null
   },
   {
-    "id": 824,
+    "id": 826,
     "composer": "Messiaen, Olivier",
     "composer_id": "148",
     "work": "Theme and Variations for Violin and Piano",
@@ -20548,7 +20613,7 @@
     "sort_key": null
   },
   {
-    "id": 825,
+    "id": 827,
     "composer": "Dvořák, Antonín",
     "composer_id": "69",
     "work": "Mazurek in E minor, Op. 49",
@@ -20573,7 +20638,7 @@
     "sort_key": 49.0
   },
   {
-    "id": 826,
+    "id": 828,
     "composer": "Sibelius, Jean",
     "composer_id": "220",
     "work": "Nocturne from Belshazzar's Feast, Op. 51",
@@ -20598,7 +20663,7 @@
     "sort_key": 51.0
   },
   {
-    "id": 827,
+    "id": 829,
     "composer": "Liszt, Franz",
     "composer_id": "136",
     "work": "Soirées de Vienne 'Valse caprice'(Arr. by Oistrakh), S. 427 No. 6",
@@ -20623,7 +20688,7 @@
     "sort_key": 427.6
   },
   {
-    "id": 828,
+    "id": 830,
     "composer": "Debussy, Claude",
     "composer_id": "58",
     "work": "La fille aux cheveux de lin(Arr. by Hartmann)",
@@ -20647,7 +20712,7 @@
     "sort_key": null
   },
   {
-    "id": 829,
+    "id": 831,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 3 in G major, K. 216",
@@ -20671,7 +20736,7 @@
     "sort_key": 216.0
   },
   {
-    "id": 830,
+    "id": 832,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Concerto in D major, Op. 61",
@@ -20695,7 +20760,7 @@
     "sort_key": 61.0
   },
   {
-    "id": 831,
+    "id": 833,
     "composer": "Prokofiev, Sergei",
     "composer_id": "179",
     "work": "Violin Concerto No. 1 in D minor, Op. 19",
@@ -20719,7 +20784,7 @@
     "sort_key": 19.0
   },
   {
-    "id": 832,
+    "id": 834,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Sonata in D major, K. 306 (300i)",
@@ -20743,7 +20808,7 @@
     "sort_key": 306.0
   },
   {
-    "id": 833,
+    "id": 835,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Concerto for Two Violins in D minor, BWV 1043",
@@ -20771,7 +20836,7 @@
     "sort_key": 1043.0
   },
   {
-    "id": 834,
+    "id": 836,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Concerto in D major, Op. 61",
@@ -20796,7 +20861,7 @@
     "sort_key": 61.0
   },
   {
-    "id": 835,
+    "id": 837,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Sonata in F major, K. 377",
@@ -20820,7 +20885,7 @@
     "sort_key": 377.0
   },
   {
-    "id": 836,
+    "id": 838,
     "composer": "Schubert, Franz",
     "composer_id": "210",
     "work": "Violin Sonata in A major 'Duo', D. 574",
@@ -20844,7 +20909,7 @@
     "sort_key": 574.0
   },
   {
-    "id": 837,
+    "id": 839,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Sonata No. 7 in C minor, Op. 30 No. 2",
@@ -20868,7 +20933,7 @@
     "sort_key": 30.2
   },
   {
-    "id": 838,
+    "id": 840,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "6 Variations on 'Hélas, j'ai perdu mon amant', K. 360/374b",
@@ -20892,7 +20957,7 @@
     "sort_key": 360.0
   },
   {
-    "id": 839,
+    "id": 841,
     "composer": "Schubert, Franz",
     "composer_id": "210",
     "work": "Allegro giusto from Violin Sonata No. 3 in G minor, D. 408",
@@ -20916,7 +20981,7 @@
     "sort_key": 408.0
   },
   {
-    "id": 840,
+    "id": 842,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Scherzo from Violin Sonata No. 5 in F major 'Spring', Op. 24",
@@ -20938,6 +21003,30 @@
     "reference": "",
     "category_id": 1,
     "sort_key": 24.3
+  },
+  {
+    "id": 843,
+    "composer": "Prokofiev, Sergei",
+    "composer_id": "179",
+    "work": "Violin Concerto No. 1 in D minor, Op. 19",
+    "date_display": "1974/09/22",
+    "date_sort": "1974-09-22",
+    "accompanists": [
+      {
+        "name": "Westerberg, Stig",
+        "role": "conductor"
+      }
+    ],
+    "orchestra": "Swedish Radio Symphony Orchestra",
+    "location": "Konserthuset, Stockholm",
+    "labels": [
+      "Doremi"
+    ],
+    "is_live": true,
+    "notes": "live",
+    "reference": "",
+    "category_id": 2,
+    "sort_key": 19.0
   },
   {
     "id": 61,

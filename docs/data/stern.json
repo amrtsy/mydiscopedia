@@ -3918,7 +3918,7 @@
     "date_sort": "1956-08-14",
     "accompanists": [],
     "orchestra": "",
-    "location": "Menton",
+    "location": "Festival de Menton",
     "labels": [
       "unissued"
     ],
@@ -3950,7 +3950,7 @@
       }
     ],
     "orchestra": "",
-    "location": "Menton",
+    "location": "Festival de Menton",
     "labels": [
       "unissued"
     ],
@@ -3974,7 +3974,7 @@
       }
     ],
     "orchestra": "Unknown Orchestra",
-    "location": "Menton",
+    "location": "Festival de Menton",
     "labels": [
       "unissued"
     ],
@@ -4002,7 +4002,7 @@
       }
     ],
     "orchestra": "Unknown Orchestra",
-    "location": "Menton",
+    "location": "Festival de Menton",
     "labels": [
       "unissued"
     ],
@@ -5501,6 +5501,10 @@
       {
         "name": "Ormandy, Eugene",
         "role": "conductor"
+      },
+      {
+        "name": "Oistrakh, David",
+        "role": "violin"
       }
     ],
     "orchestra": "Philadelphia Orchestra",
@@ -5525,6 +5529,10 @@
       {
         "name": "Ormandy, Eugene",
         "role": "conductor"
+      },
+      {
+        "name": "Oistrakh, David",
+        "role": "violin"
       }
     ],
     "orchestra": "Philadelphia Orchestra",
@@ -5549,6 +5557,10 @@
       {
         "name": "Ormandy, Eugene",
         "role": "conductor"
+      },
+      {
+        "name": "Oistrakh, David",
+        "role": "violin"
       }
     ],
     "orchestra": "Philadelphia Orchestra",
@@ -5573,6 +5585,10 @@
       {
         "name": "Ormandy, Eugene",
         "role": "conductor"
+      },
+      {
+        "name": "Oistrakh, David",
+        "role": "violin"
       }
     ],
     "orchestra": "Philadelphia Orchestra",
