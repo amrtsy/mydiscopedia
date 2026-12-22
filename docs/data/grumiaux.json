@@ -1738,7 +1738,8 @@
     "location": "Théâtre des Champs-Elysées, Paris",
     "labels": [
       "Ritardando",
-      "Spectrum Sound"
+      "Spectrum Sound",
+      "CRQ Editions"
     ],
     "is_live": true,
     "notes": "live",
@@ -1942,6 +1943,49 @@
   },
   {
     "id": 81,
+    "composer": "Mendelssohn, Felix",
+    "composer_id": "147",
+    "work": "Violin Concerto in E minor, Op. 64",
+    "date_display": "1961/01/22",
+    "date_sort": "1961-01-22",
+    "accompanists": [
+      {
+        "name": "Rosenthal, Manuel",
+        "role": "conductor"
+      }
+    ],
+    "orchestra": "Orchestre national de la RTF(1949-1964)",
+    "location": "Palais de la Méditerranée, Nice",
+    "labels": [
+      "EMI(DVD)"
+    ],
+    "is_live": true,
+    "notes": "live",
+    "reference": "",
+    "category_id": 2,
+    "sort_key": 64.0
+  },
+  {
+    "id": 82,
+    "composer": "Paganini, Niccolò",
+    "composer_id": "165",
+    "work": "24 Caprices, Op. 1 No. 14 in E-flat major",
+    "date_display": "1961/01/22",
+    "date_sort": "1961-01-22",
+    "accompanists": [],
+    "orchestra": "",
+    "location": "Palais de la Méditerranée, Nice",
+    "labels": [
+      "EMI(DVD)"
+    ],
+    "is_live": true,
+    "notes": "live",
+    "reference": "",
+    "category_id": 1,
+    "sort_key": 1.14
+  },
+  {
+    "id": 83,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Concerto in D major, Op. 61",
@@ -1965,7 +2009,7 @@
     "sort_key": 61.0
   },
   {
-    "id": 82,
+    "id": 84,
     "composer": "Veracini, Francesco Maria",
     "composer_id": "247",
     "work": "Violin Sonata in A major(Arr. by Castagnone), Op. 1 No. 7",
@@ -1989,7 +2033,7 @@
     "sort_key": 1.7
   },
   {
-    "id": 83,
+    "id": 85,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Chaconne from Partita for Solo Violin No. 2 in D minor, BWV 1004",
@@ -2009,7 +2053,7 @@
     "sort_key": 1004.5
   },
   {
-    "id": 84,
+    "id": 86,
     "composer": "Debussy, Claude",
     "composer_id": "58",
     "work": "Violin Sonata in G minor",
@@ -2033,7 +2077,7 @@
     "sort_key": null
   },
   {
-    "id": 85,
+    "id": 87,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Sonata No. 1 in G major, Op. 78",
@@ -2058,7 +2102,7 @@
     "sort_key": 78.0
   },
   {
-    "id": 86,
+    "id": 88,
     "composer": "Bartók, Béla",
     "composer_id": "14",
     "work": "Romanian Folk Dances, Sz. 56",
@@ -2082,7 +2126,7 @@
     "sort_key": 56.0
   },
   {
-    "id": 87,
+    "id": 89,
     "composer": "Ravel, Maurice",
     "composer_id": "188",
     "work": "Hababera from Rapsodie espagnole",
@@ -2106,7 +2150,7 @@
     "sort_key": null
   },
   {
-    "id": 88,
+    "id": 90,
     "composer": "Fiocco, Joseph Hector",
     "composer_id": "79",
     "work": "Allegro",
@@ -2130,7 +2174,7 @@
     "sort_key": null
   },
   {
-    "id": 89,
+    "id": 91,
     "composer": "Mussorgsky, Modest",
     "composer_id": "157",
     "work": "Hopak(Arr. by Rachmaninov)",
@@ -2154,7 +2198,7 @@
     "sort_key": null
   },
   {
-    "id": 90,
+    "id": 92,
     "composer": "Stravinsky, Igor",
     "composer_id": "229",
     "work": "Violin Concerto in D major",
@@ -2179,7 +2223,7 @@
     "sort_key": null
   },
   {
-    "id": 91,
+    "id": 93,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 4 in D major, K. 218",
@@ -2203,7 +2247,7 @@
     "sort_key": 218.0
   },
   {
-    "id": 92,
+    "id": 94,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Sonata No. 1 in D major, Op. 12 No. 1",
@@ -2227,7 +2271,7 @@
     "sort_key": 12.1
   },
   {
-    "id": 93,
+    "id": 95,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Sonata No. 1 in G major, Op. 78",
@@ -2251,7 +2295,7 @@
     "sort_key": 78.0
   },
   {
-    "id": 94,
+    "id": 96,
     "composer": "Stravinsky, Igor",
     "composer_id": "229",
     "work": "Divertimento",
@@ -2275,7 +2319,7 @@
     "sort_key": null
   },
   {
-    "id": 95,
+    "id": 97,
     "composer": "Debussy, Claude",
     "composer_id": "58",
     "work": "Violin Sonata in G minor",
@@ -2299,7 +2343,7 @@
     "sort_key": null
   },
   {
-    "id": 96,
+    "id": 98,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 1 in B-flat major, K. 207",
@@ -2324,7 +2368,7 @@
     "sort_key": 207.0
   },
   {
-    "id": 97,
+    "id": 99,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 5 in A major 'Turkish', K. 219",
@@ -2348,7 +2392,7 @@
     "sort_key": 219.0
   },
   {
-    "id": 98,
+    "id": 100,
     "composer": "Lalo, Édouard",
     "composer_id": "130",
     "work": "Symphonie espagnole, Op.21",
@@ -2373,7 +2417,7 @@
     "sort_key": 21.0
   },
   {
-    "id": 99,
+    "id": 101,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Double Concerto in A minor, Op. 102",
@@ -2402,7 +2446,7 @@
     "sort_key": 102.0
   },
   {
-    "id": 100,
+    "id": 102,
     "composer": "Saint-Saëns, Camille",
     "composer_id": "197",
     "work": "Introduction et Rondo Capriccioso, Op. 28",
@@ -2426,7 +2470,7 @@
     "sort_key": 28.0
   },
   {
-    "id": 101,
+    "id": 103,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Concerto in D major, Op. 61",
@@ -2439,10 +2483,11 @@
       }
     ],
     "orchestra": "Orchestre national de l'ORTF(1964-1974)",
-    "location": "",
+    "location": "Salle Pleyel, Paris",
     "labels": [
       "World Music Express",
-      "Antal Doráti Society"
+      "Antal Doráti Society",
+      "EMI(DVD)"
     ],
     "is_live": true,
     "notes": "live",
@@ -2451,7 +2496,7 @@
     "sort_key": 61.0
   },
   {
-    "id": 102,
+    "id": 104,
     "composer": "Bruch, Max",
     "composer_id": "37",
     "work": "Violin Concerto No. 1 in G minor, Op. 26",
@@ -2475,7 +2520,7 @@
     "sort_key": 26.0
   },
   {
-    "id": 103,
+    "id": 105,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 3 in G major, K. 216",
@@ -2499,7 +2544,7 @@
     "sort_key": 216.0
   },
   {
-    "id": 104,
+    "id": 106,
     "composer": "Schubert, Franz",
     "composer_id": "210",
     "work": "Violin Sonata No. 1 in D major, D. 384",
@@ -2523,7 +2568,7 @@
     "sort_key": 384.0
   },
   {
-    "id": 105,
+    "id": 107,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Sonata No. 2 in A major, Op. 100",
@@ -2547,7 +2592,7 @@
     "sort_key": 100.0
   },
   {
-    "id": 106,
+    "id": 108,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Sonata in B-flat major, K. 378",
@@ -2571,7 +2616,7 @@
     "sort_key": 378.0
   },
   {
-    "id": 107,
+    "id": 109,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Concerto in D major, Op. 61",
@@ -2596,7 +2641,7 @@
     "sort_key": 61.0
   },
   {
-    "id": 108,
+    "id": 110,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Concerto in D major, Op. 61",
@@ -2620,7 +2665,7 @@
     "sort_key": 61.0
   },
   {
-    "id": 109,
+    "id": 111,
     "composer": "Chausson, Amédée-Ernest",
     "composer_id": "46",
     "work": "Poème, Op. 25",
@@ -2644,7 +2689,7 @@
     "sort_key": 25.0
   },
   {
-    "id": 110,
+    "id": 112,
     "composer": "Ravel, Maurice",
     "composer_id": "188",
     "work": "Tzigane",
@@ -2668,7 +2713,50 @@
     "sort_key": null
   },
   {
-    "id": 111,
+    "id": 113,
+    "composer": "Bach, Johann Sebastian",
+    "composer_id": "10",
+    "work": "Chaconne from Partita for Solo Violin No. 2 in D minor, BWV 1004",
+    "date_display": "1967/03/21",
+    "date_sort": "1967-03-21",
+    "accompanists": [],
+    "orchestra": "",
+    "location": "ORTF, Paris",
+    "labels": [
+      "unissued"
+    ],
+    "is_live": false,
+    "notes": null,
+    "reference": "",
+    "category_id": 1,
+    "sort_key": 1004.5
+  },
+  {
+    "id": 114,
+    "composer": "Bloch, Ernest",
+    "composer_id": "27",
+    "work": "Nigun from Baal shem: Three Pictures of Chassidic life",
+    "date_display": "1967/03/21",
+    "date_sort": "1967-03-21",
+    "accompanists": [
+      {
+        "name": "Chometon, André",
+        "role": "piano"
+      }
+    ],
+    "orchestra": "",
+    "location": "ORTF, Paris",
+    "labels": [
+      "unissued"
+    ],
+    "is_live": false,
+    "notes": null,
+    "reference": "",
+    "category_id": 1,
+    "sort_key": null
+  },
+  {
+    "id": 115,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Concerto in D major, Op. 61",
@@ -2692,7 +2780,7 @@
     "sort_key": 61.0
   },
   {
-    "id": 112,
+    "id": 116,
     "composer": "Haydn, Michael",
     "composer_id": "312",
     "work": "Violin Concerto in A major, MH 207",
@@ -2716,7 +2804,7 @@
     "sort_key": 207.0
   },
   {
-    "id": 113,
+    "id": 117,
     "composer": "Ravel, Maurice",
     "composer_id": "188",
     "work": "Tzigane",
@@ -2740,7 +2828,7 @@
     "sort_key": null
   },
   {
-    "id": 114,
+    "id": 118,
     "composer": "Berg, Alban",
     "composer_id": "20",
     "work": "Violin Concerto",
@@ -2764,7 +2852,7 @@
     "sort_key": null
   },
   {
-    "id": 115,
+    "id": 119,
     "composer": "Stravinsky, Igor",
     "composer_id": "229",
     "work": "Violin Concerto in D major",
@@ -2788,7 +2876,7 @@
     "sort_key": null
   },
   {
-    "id": 116,
+    "id": 120,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Concerto in D major, Op. 77",
@@ -2812,7 +2900,7 @@
     "sort_key": 77.0
   },
   {
-    "id": 117,
+    "id": 121,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 3 in G major, K. 216",
@@ -2836,7 +2924,7 @@
     "sort_key": 216.0
   },
   {
-    "id": 118,
+    "id": 122,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Violin Concerto No. 2 in E major, BWV 1042",
@@ -2855,7 +2943,7 @@
     "sort_key": 1042.0
   },
   {
-    "id": 119,
+    "id": 123,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 3 in G major, K. 216",
@@ -2874,7 +2962,7 @@
     "sort_key": 216.0
   },
   {
-    "id": 120,
+    "id": 124,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Adagio in E major, K. 261",
@@ -2893,7 +2981,7 @@
     "sort_key": 261.0
   },
   {
-    "id": 121,
+    "id": 125,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Rondo in C major, K. 373",
@@ -2912,7 +3000,7 @@
     "sort_key": 373.0
   },
   {
-    "id": 122,
+    "id": 126,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Concerto in D major, Op. 77",
@@ -2937,7 +3025,7 @@
     "sort_key": 77.0
   },
   {
-    "id": 123,
+    "id": 127,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Concerto in D major, Op. 61",
@@ -2961,7 +3049,7 @@
     "sort_key": 61.0
   },
   {
-    "id": 124,
+    "id": 128,
     "composer": "Mendelssohn, Felix",
     "composer_id": "147",
     "work": "Violin Concerto in E minor, Op. 64",
@@ -2985,7 +3073,7 @@
     "sort_key": 64.0
   },
   {
-    "id": 125,
+    "id": 129,
     "composer": "Bruch, Max",
     "composer_id": "37",
     "work": "Violin Concerto No. 1 in G minor, Op. 26",
@@ -3009,7 +3097,7 @@
     "sort_key": 26.0
   },
   {
-    "id": 126,
+    "id": 130,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Violin Concerto in D major, Op. 77",
@@ -3033,7 +3121,7 @@
     "sort_key": 77.0
   },
   {
-    "id": 127,
+    "id": 131,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Violin Concerto in D major, Op. 61",
@@ -3058,7 +3146,7 @@
     "sort_key": 61.0
   },
   {
-    "id": 128,
+    "id": 132,
     "composer": "Berg, Alban",
     "composer_id": "20",
     "work": "Violin Concerto",
@@ -3082,7 +3170,7 @@
     "sort_key": null
   },
   {
-    "id": 129,
+    "id": 133,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 3 in G major, K. 216",
@@ -3106,7 +3194,7 @@
     "sort_key": 216.0
   },
   {
-    "id": 130,
+    "id": 134,
     "composer": "Ravel, Maurice",
     "composer_id": "188",
     "work": "Tzigane",
@@ -3130,7 +3218,7 @@
     "sort_key": null
   },
   {
-    "id": 131,
+    "id": 135,
     "composer": "Tchaikovsky, Pyotr Ilyich",
     "composer_id": "238",
     "work": "Violin Concerto in D major, Op. 35",
@@ -3155,7 +3243,7 @@
     "sort_key": 35.0
   },
   {
-    "id": 132,
+    "id": 136,
     "composer": "Bruch, Max",
     "composer_id": "37",
     "work": "Violin Concerto No. 1 in G minor, Op. 26",
@@ -3179,7 +3267,7 @@
     "sort_key": 26.0
   },
   {
-    "id": 133,
+    "id": 137,
     "composer": "Brahms, Johannes",
     "composer_id": "34",
     "work": "Double Concerto in A minor, Op. 102",
@@ -3207,7 +3295,7 @@
     "sort_key": 102.0
   },
   {
-    "id": 134,
+    "id": 138,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 5 in A major 'Turkish', K. 219",
@@ -3231,7 +3319,7 @@
     "sort_key": 219.0
   },
   {
-    "id": 135,
+    "id": 139,
     "composer": "Vivaldi, Antonio",
     "composer_id": "253",
     "work": "Violin Concerto in E major, Op. 8 No. 1 RV 269",
@@ -3255,7 +3343,7 @@
     "sort_key": 8.01
   },
   {
-    "id": 136,
+    "id": 140,
     "composer": "Vivaldi, Antonio",
     "composer_id": "253",
     "work": "Violin Concerto in G minor, Op. 8 No. 2 RV 315",
@@ -3279,7 +3367,7 @@
     "sort_key": 8.02
   },
   {
-    "id": 137,
+    "id": 141,
     "composer": "Vivaldi, Antonio",
     "composer_id": "253",
     "work": "Violin Concerto in F major, Op. 8 No. 3 RV 293",
@@ -3303,7 +3391,7 @@
     "sort_key": 8.03
   },
   {
-    "id": 138,
+    "id": 142,
     "composer": "Vivaldi, Antonio",
     "composer_id": "253",
     "work": "Violin Concerto in F minor, Op. 8 No. 4 RV 297",
@@ -3327,7 +3415,7 @@
     "sort_key": 8.04
   },
   {
-    "id": 139,
+    "id": 143,
     "composer": "Schubert, Franz",
     "composer_id": "210",
     "work": "Violin Sonata No. 3 in G minor, D. 408",
@@ -3351,7 +3439,7 @@
     "sort_key": 408.0
   },
   {
-    "id": 140,
+    "id": 144,
     "composer": "Schubert, Franz",
     "composer_id": "210",
     "work": "Violin Sonata in A major 'Duo', D. 574",
@@ -3375,7 +3463,7 @@
     "sort_key": 574.0
   },
   {
-    "id": 141,
+    "id": 145,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Sonata in E minor, K. 304",
@@ -3399,7 +3487,7 @@
     "sort_key": 304.0
   },
   {
-    "id": 142,
+    "id": 146,
     "composer": "Fauré, Gabriel",
     "composer_id": "76",
     "work": "Violin Sonata No. 1 in A minor, Op. 13",
@@ -3423,7 +3511,7 @@
     "sort_key": 13.0
   },
   {
-    "id": 143,
+    "id": 147,
     "composer": "Haydn, Joseph",
     "composer_id": "110",
     "work": "Violin Concerto No. 1 in C major, Hob. VIIa",
@@ -3447,7 +3535,7 @@
     "sort_key": 7.0
   },
   {
-    "id": 144,
+    "id": 148,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Concerto No. 1 in B-flat major, K. 207",
@@ -3471,7 +3559,7 @@
     "sort_key": 207.0
   },
   {
-    "id": 145,
+    "id": 149,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Romance No. 2 in F major, Op. 50",
@@ -3495,7 +3583,7 @@
     "sort_key": 50.0
   },
   {
-    "id": 146,
+    "id": 150,
     "composer": "Beethoven, Ludwig van",
     "composer_id": "16",
     "work": "Romance No. 1 in G major, Op. 40",
@@ -3519,7 +3607,7 @@
     "sort_key": 40.0
   },
   {
-    "id": 147,
+    "id": 151,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Rondo in C major, K. 373",
@@ -3543,7 +3631,7 @@
     "sort_key": 373.0
   },
   {
-    "id": 148,
+    "id": 152,
     "composer": "Haydn, Joseph",
     "composer_id": "110",
     "work": "Violin Concerto No. 1 in C major, Hob. VIIa",
@@ -3567,7 +3655,7 @@
     "sort_key": 7.0
   },
   {
-    "id": 149,
+    "id": 153,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Rondo in C major, K. 373",
@@ -3591,7 +3679,7 @@
     "sort_key": 373.0
   },
   {
-    "id": 150,
+    "id": 154,
     "composer": "Bach, Johann Sebastian",
     "composer_id": "10",
     "work": "Sarabande from Partita for Solo Violin No. 2 in D minor, BWV 1004",
@@ -3610,7 +3698,7 @@
     "sort_key": 1004.3
   },
   {
-    "id": 151,
+    "id": 155,
     "composer": "Mozart, Wolfgang Amadeus",
     "composer_id": "156",
     "work": "Violin Sonata in B-flat major, K. 378",
@@ -3635,7 +3723,7 @@
     "sort_key": 378.0
   },
   {
-    "id": 152,
+    "id": 156,
     "composer": "Fauré, Gabriel",
     "composer_id": "76",
     "work": "Violin Sonata No. 1 in A minor, Op. 13",
@@ -3660,7 +3748,7 @@
     "sort_key": 13.0
   },
   {
-    "id": 153,
+    "id": 157,
     "composer": "Lekeu, Guillaume",
     "composer_id": "133",
     "work": "Violin Sonata in G major",
