@@ -91,8 +91,8 @@
       "Green Door"
     ],
     "is_live": false,
-    "notes": "https://youtu.be/SUtcQ516HUw?si=IaYK08PFJRIpevsv",
-    "reference": "",
+    "notes": null,
+    "reference": "https://youtu.be/SUtcQ516HUw?si=IaYK08PFJRIpevsv",
     "category_id": 1,
     "sort_key": 1.2
   },
@@ -520,7 +520,8 @@
     "location": "",
     "labels": [
       "Arlecchino",
-      "Forgotten Records"
+      "Forgotten Records",
+      "Spectrum Sound"
     ],
     "is_live": false,
     "notes": null,
@@ -545,7 +546,8 @@
     "location": "",
     "labels": [
       "Arlecchino",
-      "Forgotten Records"
+      "Forgotten Records",
+      "Spectrum Sound"
     ],
     "is_live": false,
     "notes": null,
@@ -10800,7 +10802,8 @@
     "labels": [
       "Disco Archivia",
       "Venezia",
-      "Vibrato"
+      "Vibrato",
+      "St-Laurent Studio"
     ],
     "is_live": true,
     "notes": "live",
@@ -13628,8 +13631,8 @@
     "composer": "Paganini, Niccolò",
     "composer_id": "165",
     "work": "Violin Concerto No. 1 in D major, Op. 6",
-    "date_display": "1975/06",
-    "date_sort": "1975-06-01",
+    "date_display": "1975/06/22-23",
+    "date_sort": "1975-06-22",
     "accompanists": [
       {
         "name": "Gibson, Alexander",
@@ -13653,8 +13656,8 @@
     "composer": "Paganini, Niccolò",
     "composer_id": "165",
     "work": "Violin Concerto No. 4 in D minor",
-    "date_display": "1975/06",
-    "date_sort": "1975-06-01",
+    "date_display": "1975/06/25-26",
+    "date_sort": "1975-06-25",
     "accompanists": [
       {
         "name": "Gibson, Alexander",
